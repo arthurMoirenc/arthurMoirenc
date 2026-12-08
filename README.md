@@ -1,7 +1,13 @@
 ## 👨‍💻 À propos de moi
 ![📝 À propos](https://img.shields.io/badge/-📝%20À%20propos-4CAF50?style=for-the-badge)
 
-Je m'appelle **Arthur Moirenc**, j'ai **19 ans** et je suis actuellement en **BTS CIEL (option Réseaux)** au **lycée Astier**.
+Ancien étudiant en BTS CIEL (Cybersécurité, Informatique et Réseaux), je me suis progressivement orienté vers la communication, la création graphique et la production audiovisuelle.
+
+Ce GitHub rassemble principalement mes anciens projets informatiques et développements réalisés durant mon parcours en informatique.
+
+Aujourd'hui étudiant en BTS Communication, je développe de nouvelles compétences dans les domaines de la communication digitale, de la création de contenus et de l'audiovisuel.
+
+Les projets présents ici témoignent de mon ancien parcours technique et de mon intérêt pour la création numérique.
 
 ![🎯 Motivation](https://img.shields.io/badge/-🎯%20Motivation-FF9800?style=for-the-badge)
 
